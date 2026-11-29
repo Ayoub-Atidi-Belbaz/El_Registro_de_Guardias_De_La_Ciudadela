@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F14"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:text="CENSO DEL EJÉRCITO REAL"
+            android:textColor="#2ECC71"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNombreBatallon"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:hint="Nombre del batallón"
+            android:inputType="text"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#75757A" />
+
+        <EditText
+            android:id="@+id/etNumeroSoldados"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="20dp"
+            android:hint="Número de soldados"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#75757A" />
+
+        <Button
+            android:id="@+id/btnRegistrar"
+            android:layout_width="260dp"
+            android:layout_height="54dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#6C5CE7"
+            android:text="Registrar / Actualizar"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnLicenciar"
+            android:layout_width="260dp"
+            android:layout_height="54dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#C0392B"
+            android:text="Licenciar Batallón"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnRevista"
+            android:layout_width="260dp"
+            android:layout_height="54dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#34495E"
+            android:text="Pasar Revista General"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#1E1E26">
+
+            <TextView
+                android:id="@+id/tvConsolaBD"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:padding="12dp"
+                android:text="Consola de mando a la espera de órdenes"
+                android:textColor="#2ECC71"
+                android:textSize="14sp" />
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</LinearLayout>
