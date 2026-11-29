@@ -47,6 +47,8 @@ class PreferenciasActivity : AppCompatActivity() {
     override fun onResume() {
         super.onResume()
         restaurarInterfaz()
+        val prefs = getSharedPreferences("RegistroGuardia", Context.MODE_PRIVATE)
+        etNombre.setText(prefs.getString("KEY_SOLDADO", ""))
     }
 
     private fun guardarDatosGuardia(nombre: String, rango: Int, estado: Boolean) {
